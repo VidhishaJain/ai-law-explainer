@@ -1,25 +1,24 @@
 # AI law in plain English
 
-Source: EU AI Act (Regulation (EU) 2024/1689), official text on EUR-Lex. Model: gemini-3.5-flash.
+Source: EU AI Act (Regulation (EU) 2024/1689), consolidated text of 27 July 2026, from the EU Publications Office. Model: gemini-3.5-flash.
 
-## EU AI Act, Article 4 (AI literacy)
-
-**This is the 2024 wording. Article 4 was amended from 27 July 2026: see the update in the README.**
+## EU AI Act, Article 4(1) (AI literacy)
 
 Original:
 
-> Providers and deployers of AI systems shall take measures to ensure, to their best extent, a sufficient level of AI literacy of their staff and other persons dealing with the operation and use of AI systems on their behalf, taking into account their technical knowledge, experience, education and training and the context the AI systems are to be used in, and considering the persons or groups of persons on whom the AI systems are to be used.
+> 1. Providers and deployers of AI systems shall take measures to support the development of AI literacy of their staff and other persons dealing with the operation and use of AI systems on their behalf, taking into account their technical knowledge, experience, education and training and the context the AI systems are to be used in, and considering the persons or groups of persons on whom the AI systems are to be used. This obligation does not require providers or deployers to guarantee any specific level of AI literacy of any individual.
 
 PLAIN ENGLISH:
-Providers and deployers of AI systems must take steps to ensure, to their best extent, that their staff and others handling the operation and use of the systems for them have a sufficient level of AI literacy. They must take into account those persons' technical knowledge, experience, education, training, and the context where the systems will be used. They must also consider the people or groups of people on whom the systems will be used.
+Providers and deployers of AI systems must take steps to support the development of AI literacy for their staff and others who handle the operation and use of AI systems for them. They must take into account those people's technical knowledge, experience, education, and training, as well as the context where the systems will be used. They must also consider the persons or groups of persons on whom the systems will be used. This obligation does not require providers or deployers to guarantee any specific level of AI literacy for any individual.
 
 KEY TERMS:
 - Providers: not defined in this clause.
 - Deployers: not defined in this clause.
+- AI systems: not defined in this clause.
 - AI literacy: not defined in this clause.
 
 UNCLEAR:
-The clause does not explain what specific measures must be taken or what counts as a sufficient level of AI literacy.
+The clause does not state what specific actions count as measures to support AI literacy.
 
 ---
 

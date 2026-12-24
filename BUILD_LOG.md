@@ -72,5 +72,12 @@ Downloads four articles of the EU AI Act (4, 5(1)(a), 14(1), 50(1)) from the off
 11. Human review correction (10 Dec 2026). After reading run 4 against the law, I removed one word by hand in plain_english.md: Article 5's key term "appreciably impairing" changed from "noticeably or seriously weakening a capability" to "noticeably weakening a capability", because "seriously" is stronger than the law. The unedited AI output is kept in evidence/run4_output.md.
 
 12. Wrong version of the law (found 24 Dec 2026). The notebook downloads the AI Act as published in 2024. Regulation (EU) 2026/1744 amended the Act from 27 July 2026, before this project started, and replaced Article 4. All four runs checked the explanation against the downloaded text, so none of them could notice that the text itself was out of date. Articles 5(1)(a), 14(1) and 50(1) were not amended.
-   - Fix so far: a dated note in the README and next to Article 4 in plain_english.md.
+   - First fix: a dated note in the README and next to Article 4 in plain_english.md, until the clause could be redone (entry 13).
    - Lesson: checking the output against the source isn't enough. Check that the source is the version in force.
+
+13. Run 5 (24 Dec 2026, gemini-3.5-flash): moved to the current law.
+   Evidence: evidence/run5_output.md and evidence/run5_drafts_and_checks.md
+   - The notebook now downloads the consolidated text of 27 July 2026. EUR-Lex wasn't loading that day, so it uses the EU Publications Office copy of the same text.
+   - It compares each clause with the one in plain_english.md and only explains a clause again if the wording has changed. Three clauses were identical and kept their reviewed versions, including the hand correction in entry 11.
+   - It stops with an error if a clause can't be found or doesn't contain the words expected.
+   - Article 4 was explained again. The checker found no issues, and neither did Claude's line-by-line comparison with the law.
