@@ -2,6 +2,8 @@
 
 My first Python project, built after finishing DeepLearning.AI's "AI Python for Beginners". It takes four articles of the EU AI Act, has an AI model explain each one in plain English without the legal jargon, then has the model check its own explanation against the law and fix it.
 
+> **Update, 24 December 2026:** this version uses the AI Act as first published in 2024. An amendment, Regulation (EU) 2026/1744, changed Article 4 (AI literacy) from 27 July 2026, so the Article 4 explanation here describes the old rule. Companies used to have to take measures to *ensure*, to their best extent, a sufficient level of AI literacy. They now have to take measures to *support its development*, without guaranteeing any specific level. The other three clauses, 5(1)(a), 14(1) and 50(1), were not amended. Current text: [EUR-Lex, consolidated version of 27 July 2026](https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng).
+
 ## How it works
 
 The notebook runs four steps:
@@ -51,4 +53,4 @@ Python in Jupyter Notebook, the Google Gemini API (free tier), requests, Beautif
 
 ## Source
 
-EU AI Act, Regulation (EU) 2024/1689, official text from EUR-Lex (https://eur-lex.europa.eu). © European Union.
+EU AI Act, Regulation (EU) 2024/1689, text as published in the Official Journal in 2024, from EUR-Lex (https://eur-lex.europa.eu). © European Union.

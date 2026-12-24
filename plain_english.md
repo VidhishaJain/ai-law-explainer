@@ -4,6 +4,8 @@ Source: EU AI Act (Regulation (EU) 2024/1689), official text on EUR-Lex. Model: 
 
 ## EU AI Act, Article 4 (AI literacy)
 
+**This is the 2024 wording. Article 4 was amended from 27 July 2026: see the update in the README.**
+
 Original:
 
 > Providers and deployers of AI systems shall take measures to ensure, to their best extent, a sufficient level of AI literacy of their staff and other persons dealing with the operation and use of AI systems on their behalf, taking into account their technical knowledge, experience, education and training and the context the AI systems are to be used in, and considering the persons or groups of persons on whom the AI systems are to be used.

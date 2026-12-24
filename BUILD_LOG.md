@@ -70,3 +70,7 @@ Downloads four articles of the EU AI Act (4, 5(1)(a), 14(1), 50(1)) from the off
    - Trade-off: the stricter the accuracy rules, the closer the wording stays to the law, so Articles 5 and 50 are accurate but not very simple.
 
 11. Human review correction (10 Dec 2026). After reading run 4 against the law, I removed one word by hand in plain_english.md: Article 5's key term "appreciably impairing" changed from "noticeably or seriously weakening a capability" to "noticeably weakening a capability", because "seriously" is stronger than the law. The unedited AI output is kept in evidence/run4_output.md.
+
+12. Wrong version of the law (found 24 Dec 2026). The notebook downloads the AI Act as published in 2024. Regulation (EU) 2026/1744 amended the Act from 27 July 2026, before this project started, and replaced Article 4. All four runs checked the explanation against the downloaded text, so none of them could notice that the text itself was out of date. Articles 5(1)(a), 14(1) and 50(1) were not amended.
+   - Fix so far: a dated note in the README and next to Article 4 in plain_english.md.
+   - Lesson: checking the output against the source isn't enough. Check that the source is the version in force.
